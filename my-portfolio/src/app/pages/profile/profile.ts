@@ -102,9 +102,14 @@ export class Profile {
   activeTab: 'education' | 'experience' = 'education';
   educationList = [
     {
+      key: "master2",
+      institute: "ESTIA (École Supérieure des Technologies Industrielles Avancées), Bidart, France",
+      period: "Present"
+    },
+    {
       key: "master",
       institute: "IT University Madagascar",
-      period: "Present"
+      period: "2025 - 2026"
     },
     {
       key: "bachelor",
