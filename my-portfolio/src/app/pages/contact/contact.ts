@@ -39,12 +39,10 @@ export class Contact {
         message: ''
       };
     })
-   .catch((error) => {
-  console.error('Erreur EmailJS :', error);
-  console.error('Status :', error.status);
-  console.error('Text :', error.text);
+    .catch((error) => {
 
-  alert(`Erreur ${error.status} : ${error.text}`);
-});
+      console.error(error);
+      alert('Erreur lors de l’envoi.'); // Ou créer un autre modal d’erreur
+    });
   }
 }

@@ -103,18 +103,7 @@
     "project5_feature2": "Extraction, découpage et vectorisation des contenus documentaires.",
     "project5_feature3": "Recherche sémantique des informations pertinentes dans une base vectorielle.",
     "project5_feature4": "Génération de réponses contextuelles à l'aide d'un LLM local (RAG).",
-    "project5_feature5": "Consultation des sources et des extraits ayant servi à générer les réponses.",
-
-
-    "project6_title": "Plateforme web de devis pour meubles sur mesure",
-    "project6_schedule": "1 mois",
-    "project6_person": "Solo",
-    "project6_desc": "Conception et développement d'une application web de devis pour meubles sur mesure, réalisée avec l'IA générative",
-    "project6_feature1": "Cadrage du besoin et pilotage de l'IA par prompts structurés : cahier des charges, contraintes de fiabilité",
-    "project6_feature2": "Génération de PDF : devis client et fiche de revient interne",
-    "project6_feature3": "Interface d'administration : prix, coefficients, gabarits, règles, taxes et marges modifiables sans toucher au code",
-    "project6_feature4": "Moteur de calcul : surfaces, chants, colle et quincaillerie calculés automatiquement à partir des dimensions, avec chutes et formules paramétrables",
-    "project6_feature5": "Authentification sécurisée (mots de passe chiffrés BCrypt, gestion des rôles administrateur / utilisateur)"
+    "project5_feature5": "Consultation des sources et des extraits ayant servi à générer les réponses."
 
   },
   "CONTACT": {
@@ -129,7 +118,6 @@
     "success_desc": "Je m'engage à vous répondre dans les plus brefs délais."
   },
   "EDUCATION": {
-    "master2": "Master en Science - MSc BIHAR",
     "master": "Master en Informatique",
     "bachelor": "Licence en Informatique",
     "school": "Baccalauréat Série C",

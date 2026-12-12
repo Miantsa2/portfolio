@@ -107,19 +107,7 @@
     "project5_feature2": "Document Processing: Text extraction, chunking, and vectorization of document content.",
     "project5_feature3": "Semantic Search: Retrieving relevant information from a vector database based on user queries.",
     "project5_feature4": "Contextual Answer Generation: Generating answers using a locally hosted Large Language Model (LLM) through RAG.",
-    "project5_feature5": "Source Traceability: Displaying source documents and text excerpts used to generate answers.",
-
-    
-    "project6_title": "Web platform for custom furniture quotes",
-    "project6_schedule": "1 month",
-    "project6_person": "Solo",
-    "project6_desc": "Design and development of a web application for custom furniture quotes, built with generative AI",
-    "project6_feature1": "Requirements scoping and AI steering through structured prompts: specifications and reliability constraints",
-    "project6_feature2": "PDF generation: customer quote and internal cost sheet",
-    "project6_feature3": "Admin interface: prices, coefficients, templates, rules, taxes and margins editable without touching the code",
-    "project6_feature4": "Calculation engine: surfaces, edge banding, glue and hardware computed automatically from the dimensions, with configurable waste and formulas",
-    "project6_feature5": "Secure authentication (BCrypt-hashed passwords, admin / user role management)"
-
+    "project5_feature5": "Source Traceability: Displaying source documents and text excerpts used to generate answers."
 
   },
   "CONTACT":{
@@ -136,7 +124,6 @@
   },
   
   "EDUCATION": {
-    "master2": "Master of Science - MSc BIHAR",
     "master": "Master’s Degree in Computer Science",
     "bachelor": "Bachelor's Degree in Computer Science",
     "school": "High School Diploma Series C",
@@ -153,9 +140,9 @@
     "exp2_task_4":"Collaborated with field teams to understand operational workflows",
 
     "exp3_task_1": "Participation in the migration and evolution of an existing Odoo solution",
-    "exp3_task_2": "Migration of an operational Odoo project from version 13 to version 19",
+    "exp3_task_2": "Migration of an operational Odoo project from version 13 to version 17",
     "exp3_task_3": "Analysis, cleansing, and preparation of data prior to migration",
-    "exp3_task_4": "Adaptation and validation of custom modules to ensure compatibility with Odoo 19",
+    "exp3_task_4": "Adaptation and validation of custom modules to ensure compatibility with Odoo 17",
     "exp3_task_5": "Identification and resolution of errors and compatibility issues encountered during the migration",
 
     "certification1":"Odoo module development, customization, and maintenance.",
